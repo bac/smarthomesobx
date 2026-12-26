@@ -6,7 +6,7 @@ permalink: /
 
 <div class="hero-banner">
   <img
-    src="{{ "/assets/images/banner.png" | relative_url }}"
+    src="{{ "/assets/images/banner.jpeg" | relative_url }}"
     alt="Intelligent living, coastal comfort — design and
       installation for Outer Banks cottages"
   >
